@@ -42,12 +42,7 @@ Note about article labels:
 | Magento documentation | Adobe Commerce documentation |
 | Magento installation | Adobe Commerce or Magento Open Source installation / Commerce installation |
 |Magento data or Magento database|Adobe Commerce data / Adobe Commerce database|
-|Magento <2.x.x> release|<2.x.x> release 
-Adobe Commerce and Magento Open Source <2.x.x> release
-
-Magento Open Source <2.x.x> release
-
-Adobe Commerce <2.x.x> release|
+|Magento <2.x.x> release|<2.x.x> release Adobe Commerce and Magento Open Source <2.x.x> release Magento Open Source <2.x.x> release Adobe Commerce <2.x.x> release|
 | Magento CLI| Adobe Commerce or Magento Open Source CLI / Commerce CLI|
 | Magento instance	| Adobe Commerce or Magento Open Source instance / Commerce instance|
 | Magento integration|Adobe Commerce or Magento Open Source integration / Commerce integration|
