@@ -22,8 +22,8 @@ Note about article labels:
 |Magento Quality Patches tool|Quality Patches Tool (most common name in MQP articles)|
 | Magento Quality Patches|quality patches for Adobe Commerce and Magento Open Source / Quality Patches|
 |Magento marketplace |Commerce Marketplace|
-|Citing from DevDocs|Simple citation: <Article topic> in our developer documentation / <Topic title> in our developer documentation. To differentiate between instructions in devdocs for cloud vs on-premises users you can say: "See <article topic> in our developer documentation for <type of instructions> for Adobe Commerce on our cloud infrastructure." "See <article topic> in our developer documentation for <type of instructions> for Adobe Commerce." or "See <article topic> in our developer documentation for Adobe Commerce on our cloud infrastructure.""See <article topic> in our developer documentation for Adobe Commerce."|
-|Citing from Magento User Guide | <Article topic> in our user guide / <Topic title> in our user guide. |
+|Citing from DevDocs|Simple citation: `<Article topic>` in our developer documentation / `<Topic title>` in our developer documentation. To differentiate between instructions in devdocs for cloud vs on-premises users you can say: "See `<article topic>` in our developer documentation for `<type of instructions>` for Adobe Commerce on our cloud infrastructure." "See `<article topic>` in our developer documentation for `<type of instructions>` for Adobe Commerce." or "See `<article topic>` in our developer documentation for Adobe Commerce on our cloud infrastructure."See `<article topic>` in our developer documentation for Adobe Commerce."|
+|Citing from Magento User Guide | `<Article topic>` in our user guide / `<Topic title>` in our user guide. |
 |Magento Commerce Cloud Pro|Under Affected versions and products we say "Adobe Commerce on cloud infrastructure Pro plan architecture".  But in rest of the article we say "Pro architecture" to keep it short. |
 |Magento Commerce Cloud Starter |The first instance in an article, for example under Affected versions and products, we say "Adobe Commerce on cloud infrastructure Starter plan architecture". But in rest of the article we say "Starter architecture" to keep it short. |
 |Magento certification |Adobe Commerce certification|
@@ -39,7 +39,7 @@ Note about article labels:
 | Magento documentation | Adobe Commerce documentation |
 | Magento installation | Adobe Commerce or Magento Open Source installation / Commerce installation |
 |Magento data or Magento database|Adobe Commerce data / Adobe Commerce database|
-|Magento <2.x.x> release| <2.x.x> release Adobe Commerce and Magento Open Source <2.x.x> release Magento Open Source <2.x.x> release Adobe Commerce <2.x.x> release|
+|Magento `<2.x.x>` release| `<2.x.x>` release Adobe Commerce and Magento Open Source `<2.x.x>` release Magento Open Source `<2.x.x>` release Adobe Commerce `<2.x.x>` release|
 | Magento CLI| Adobe Commerce or Magento Open Source CLI / Commerce CLI|
 | Magento instance	| Adobe Commerce or Magento Open Source instance / Commerce instance|
 | Magento integration|Adobe Commerce or Magento Open Source integration / Commerce integration|
