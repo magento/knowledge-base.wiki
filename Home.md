@@ -30,10 +30,10 @@ Note about article labels:
 |the Magento Admin |If the article is clear that it is describing an issue/problem in Adobe Commerce just say "the Admin" but if not clear consider saying "the Commerce Admin". |
 |Magento B2B |B2B for Adobe Commerce. Then just say "B2B functionality".|
 |Magento PWA |PWA Studio for that tool/feature. When talking about PWA or other PWA elements OUTSIDE of PWA Studio use "PWA for Adobe Commerce".|
-|Magento Venia storefront.|Shorthand say "Venia storefront". <br><br>Long definition: "Venia storefront is a PWA Studio based proof-of-concept designed specifically for Adobe Commerce and is built using PWA Studio Buildpack tool and PWA Studio Peregrine components".|
+|Magento Venia storefront|Shorthand say "Venia storefront". <br><br>Long definition: "Venia storefront is a PWA Studio based proof-of-concept designed specifically for Adobe Commerce and is built using PWA Studio Buildpack tool and PWA Studio Peregrine components".|
 |Magento account|If this is only for paid licenses, it should be Adobe Commerce Account, if it can be for Magento Open Source also, you can use Commerce Account. In most cases, you will be writing about issues with Adobe Commerce Account. |
 |Magento Business Intelligence|Magento Business Intelligence|
-|Magento U / University. |Adobe Learning Services|
+|Magento U / University |Adobe Learning Services|
 |Magento extensions|Extensions|
 |Magento store|"Adobe Commerce or Magento Open Source store", and then just "store" or "Commerce store"|
 | Magento documentation | Adobe Commerce documentation |
