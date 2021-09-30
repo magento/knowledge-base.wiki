@@ -12,7 +12,7 @@ Note about article labels:
 | Current content example  | Content example (rebranded)  |   
 |---|---|
 | Magento Commerce Cloud  |  Adobe Commerce on cloud infrastructure  |   
-|The Magento Enterprise Cloud Edition|dobe Commerce on cloud infrastructure |
+|The Magento Enterprise Cloud Edition| Adobe Commerce on cloud infrastructure |
 | Magento Commerce On-Premise   | Adobe Commerce on-premises  |   
 |  Magento Commerce (all deployment methods) | Adobe Commerce (all deployment methods)  |   
 |  Magento code         | code for Adobe Commerce & Magento Open Source (assuming works for both)|
