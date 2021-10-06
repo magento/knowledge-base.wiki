@@ -38,7 +38,7 @@ Note about article labels:
 |Magento U / University |Adobe Learning Services|
 |Magento extensions|Extensions|
 |Magento store|"Adobe Commerce or Magento Open Source store", and then just "store" or "Commerce store"|
-|Magento Inventory|Magento Inventory. For now do not rebrand as Magento Inventory is the name of the module, in code and has not been changed.|
+|Magento Inventory|Magento Inventory. For now do not rebrand. Magento Inventory is the name of the module, in code and has not been changed.|
 | Magento documentation | Adobe Commerce documentation |
 | Magento installation | Adobe Commerce or Magento Open Source installation / Commerce installation |
 |Magento data or Magento database|Adobe Commerce data / Adobe Commerce database|
