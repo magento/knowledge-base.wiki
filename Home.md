@@ -9,6 +9,7 @@ Note about article labels:
 * Do not add "Adobe Commerce" label several times, if the article applies to both on-premises and cloud, add "Adobe Commerce", "on-premises","cloud infrastructure".
 * When articles mention pro and starter just say "Pro" and "Starter" in labels. However, the full name which should be used in the body of articles is "Adobe Commerce on cloud infrastructure Pro plan architecture" in the first instance and then in rest of the article "Pro architecture" to keep it short. For starter it is  "Adobe Commerce on cloud infrastructure Starter plan architecture" but in rest of the article, we say "Starter architecture" to keep it short. 
 * Use "Magento Open Source" as a label, not "open source".
+* For now do not rebrand/rename Magento modules as in general modules have not been renamed. 
 
 | Current content example  | Content example (rebranded)  |   
 |---|---|
@@ -38,7 +39,6 @@ Note about article labels:
 |Magento U / University |Adobe Learning Services|
 |Magento extensions|Extensions|
 |Magento store|"Adobe Commerce or Magento Open Source store", and then just "store" or "Commerce store"|
-|Magento Inventory|Magento Inventory. For now do not rebrand. Magento Inventory is the name of the module, in code and has not been changed.|
 | Magento documentation | Adobe Commerce documentation |
 | Magento installation | Adobe Commerce or Magento Open Source installation / Commerce installation |
 |Magento data or Magento database|Adobe Commerce data / Adobe Commerce database|
