@@ -4,6 +4,9 @@ The below lists Adobe replacement terms for Magento in our support knowledge bas
 
 Notes about rebranding:
 * For now do not rebrand/rename Magento modules as in general modules have not been renamed. 
+* Avoid making changes to steps to reproduce or solution steps:
+ apart from replacing "the Magento admin" with "the Commerce Admin". 
+* DO NOT change names that refer to click-able elements in the Magento interface, code, modules, directory names, keywords that are used for search etc
 
 Note about article labels: 
 
