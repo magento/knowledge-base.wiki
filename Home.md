@@ -53,4 +53,4 @@ Note about article labels:
 | Magento instance	| Adobe Commerce or Magento Open Source instance / Commerce instance|
 | Magento integration|Adobe Commerce or Magento Open Source integration / Commerce integration|
 |Magento catalog|Adobe Commerce or Magento Open Source catalog / Commerce catalog|
-
+|Magento P1 notification hotline|Adobe Commerce P1 notification hotline|
