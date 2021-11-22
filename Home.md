@@ -54,3 +54,4 @@ Note about article labels:
 | Magento integration|Adobe Commerce or Magento Open Source integration / Commerce integration|
 |Magento catalog|Adobe Commerce or Magento Open Source catalog / Commerce catalog|
 |Magento P1 notification hotline|Adobe Commerce P1 notification hotline|
+|Magento Services(when talking about https://docs.magento.com/user-guide/system/saas.html)|Commerce Services|
