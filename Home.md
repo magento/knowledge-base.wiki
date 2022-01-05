@@ -55,3 +55,4 @@ Note about article labels:
 |Magento catalog|Adobe Commerce or Magento Open Source catalog / Commerce catalog|
 |Magento P1 notification hotline|Adobe Commerce P1 notification hotline|
 |Magento Services(when talking about https://docs.magento.com/user-guide/system/saas.html)|Commerce Services|
+|Magento Order Management (MOM)|The first time the term appears in the article we introduce the product as “Magento Order Management System (OMS) for Adobe Commerce” and then just refer to “OMS” in the rest of the article?|
