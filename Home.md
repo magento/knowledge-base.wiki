@@ -56,3 +56,5 @@ Note about article labels:
 |Magento P1 notification hotline|Adobe Commerce P1 notification hotline|
 |Magento Services(when talking about https://docs.magento.com/user-guide/system/saas.html)|Commerce Services|
 |Magento Order Management System (OMS)|The first time the term appears in an article we introduce the product as “Magento Order Management System (OMS) for Adobe Commerce” and then just refer to “OMS” in the rest of the article|
+|Magento 2|Adobe Commerce|
+
