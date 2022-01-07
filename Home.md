@@ -57,4 +57,6 @@ Note about article labels:
 |Magento Services(when talking about https://docs.magento.com/user-guide/system/saas.html)|Commerce Services|
 |Magento Order Management System (OMS)|The first time the term appears in an article we introduce the product as “Magento Order Management System (OMS) for Adobe Commerce” and then just refer to “OMS” in the rest of the article|
 |Magento 2|Adobe Commerce|
-|Magento module|The first time in an article say Adobe Commerce module and then add limit to "module" |
+|Magento module|The first time in an article say Adobe Commerce module and then add limit to "module"|
+|Magento Inventory (MSI)|Inventory Management (MSI)| 
+
