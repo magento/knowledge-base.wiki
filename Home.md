@@ -59,4 +59,5 @@ Note about article labels:
 |Magento 2|Adobe Commerce|
 |Magento module|The first time in an article say Adobe Commerce module and then add limit to "module"|
 |Magento Inventory (MSI)|Inventory Management (MSI)| 
+|Magento ID| Magento ID| 
 
