@@ -25,7 +25,7 @@ Note about article labels:
 |  Magento Commerce (all deployment methods) | Adobe Commerce (all deployment methods)  |   
 |  Magento code         | code for Adobe Commerce & Magento Open Source (assuming works for both)|
 |Magento status|Adobe Commerce status|
-|Magento Knowledge Base|Adobe Commerce Support Knowledge Base. When citing "in our support knowledge base".|
+|Magento Knowledge Base (no matter what location, Zendesk or ExL)|Adobe Commerce Support Knowledge Base. When citing "in our support knowledge base".|
 |Experience League | Adobe Experience League. Example: "Refer to ... in the Adobe Experience League documentation".|
 |Magento support |Adobe Commerce support|
 |Magento patch|Follow style guide in devdocs release policy https://devdocs.magento.com/release/policy/<br> So can say "This article explains how to use a new security patch from Adobe Commerce..." or "This article explains how to solve <issue description> with a hotfix provided by Adobe Commerce.."|
